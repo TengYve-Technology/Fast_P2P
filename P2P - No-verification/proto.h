@@ -64,7 +64,7 @@ static const uint32_t MAX_WORKER_CONNS = 64;
 
 // ===== 编译期开关 =====
 // 缓存大小
-static const size_t TRANSFER_BUFFER_SIZE = 8;
+static const size_t TRANSFER_BUFFER_SIZE = 8 * 1024 * 1024;
 
 // 是否启用 CRC 校验。两端必须同时为 true 或同时为 false。
 static const bool ENABLE_CRC = false;
